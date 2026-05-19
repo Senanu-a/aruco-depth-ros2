@@ -1,0 +1,23 @@
+# ROS 2 build outputs
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Colcon
+.colcon/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+
+# Logs
+*.log
